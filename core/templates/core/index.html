@@ -1,12 +1,8 @@
-{% load static %}
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <title>Portofolio Saya</title>
-    <link rel="stylesheet" href="{% static 'core/style.css' %}">
-</head>
-<body>
+{% extends 'core/base.html' %}
+
+{% block title %}Beranda | Portofolio Saya{% endblock %}
+
+{% block content %}
     <div class="card">
         <h1>Halo, Selamat Datang di Portofolio Saya! 🚀</h1>
         <h3>Web Developer | Python & Django Enthusiast</h3>
@@ -19,5 +15,4 @@
             <li>Database Management</li>
         </ul>
     </div>
-</body>
-</html>
+{% endblock %}
