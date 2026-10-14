@@ -1,4 +1,4 @@
-grep -n "copy" core/templates/core/base.html{% load static %}
+{% load static %}
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -9,15 +9,16 @@ grep -n "copy" core/templates/core/base.html{% load static %}
 </head>
 <body>
     <nav>
-	<a href="{% url 'index' %}">Beranda</a>
-	<a href="{% url 'about' %}">Tentang Saya</a>
-    <nav>
+        <a href="{% url 'index' %}">Beranda</a>
+        <a href="{% url 'about' %}">Tentang Saya</a>
+	<a href="{% url 'projects' %}">Proyek</a>
+    </nav>
 
     {% block content %}
     {% endblock %}
 
     <footer>
-	<p>&copy; 2026 Portofolio Saya. Dibangun dengan Django.</p>
-    <footer>
+        <p>&copy; 2026 Portofolio Saya. Dibangun dengan Django.</p>
+    </footer>
 </body>
 </html>
