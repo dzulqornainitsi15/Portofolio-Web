@@ -11,7 +11,17 @@
             'hero.lead': 'Hai!!, saya',
             'hero.name': 'Dzulqornain',
             'hero.roles.1': 'Administrator Infrastruktur TI & Sistem Linux',
-            'hero.roles.2': 'Penggemar Pengembangan Web Python'
+            'hero.roles.2': 'Penggemar Pengembangan Web Python',
+            'about.title': 'Di balik koneksi.',
+            'about.intro': 'Saya Dzulqornain, seorang Administrator Infrastruktur TI dan Sistem Linux yang juga menyukai pengembangan web.',
+            'about.skills': 'Keahlian Inti',
+            'about.education': 'Linimasa Pendidikan',
+            'about.organizations': 'Linimasa Organisasi',
+            'about.current': 'Saat Ini',
+            'project.title': 'Eksplorasi<br>terpilih.',
+            'project.intro': 'Proyek-proyek ini tumbuh dari pekerjaan langsung di bidang infrastruktur TI, jaringan, dan otomasi.',
+            'contact.title': 'Mari bicara<br>teknologi.',
+            'contact.intro': 'Pilih kanal yang sesuai dengan percakapan, dari pembaruan profesional dan kode hingga hal yang sedang saya dengarkan.'
         },
         en: {
             'nav.home': 'Home',
@@ -24,7 +34,17 @@
             'hero.lead': 'Hi!!, I\'m',
             'hero.name': 'Dzulqornain',
             'hero.roles.1': 'IT Infrastructure & Linux System Administrator',
-            'hero.roles.2': 'Python Web Developer Enthusiast'
+            'hero.roles.2': 'Python Web Developer Enthusiast',
+            'about.title': 'Behind the connections.',
+            'about.intro': 'I am Dzulqornain, an IT Infrastructure and Linux System Administrator who also enjoys web development.',
+            'about.skills': 'Core Skills',
+            'about.education': 'Education Timeline',
+            'about.organizations': 'Organizational Timeline',
+            'about.current': 'Current',
+            'project.title': 'Selected<br>explorations.',
+            'project.intro': 'These projects grow from hands-on work in IT infrastructure, networking, and automation.',
+            'contact.title': 'Let\'s talk<br>technology.',
+            'contact.intro': 'Choose the place that fits the conversation, from professional updates and code to what I am listening to.'
         }
     };
 
@@ -35,7 +55,7 @@
         document.documentElement.lang = lang;
         document.querySelectorAll('[data-i18n]').forEach(function (el) {
             var text = dict[lang][el.getAttribute('data-i18n')];
-            if (text !== undefined) { el.textContent = text; }
+            if (text !== undefined) { el.innerHTML = text; }
         });
         document.querySelectorAll('[data-lang-option]').forEach(function (btn) {
             var active = btn.getAttribute('data-lang-option') === lang;
