@@ -5,21 +5,61 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{% block title %}Portofolio Saya{% endblock %}</title>
+    <script>
+        (function () {
+            try {
+                if (localStorage.getItem('theme') === 'dark') {
+                    document.documentElement.classList.add('dark');
+                }
+            } catch (e) {}
+        })();
+    </script>
     <link rel="stylesheet" href="{% static 'core/style.css' %}">
 </head>
 <body>
-    <nav>
-        <a href="{% url 'index' %}">Beranda</a>
-        <a href="{% url 'about' %}">Tentang Saya</a>
-        <a href="{% url 'projects' %}">Proyek</a>
-        <a href="{% url 'contact' %}">Kontak</a>
-    </nav>
+    <div class="site-shell">
+        <div class="ambient ambient--one" aria-hidden="true"></div>
+        <div class="ambient ambient--two" aria-hidden="true"></div>
 
-    {% block content %}
-    {% endblock %}
+        <header class="site-header">
+            <nav class="nav-glass" aria-label="Navigasi utama">
+                <div class="nav-left" aria-hidden="true"></div>
 
-    <footer>
-        <p>&copy; 2026 Portofolio Saya. Dibangun dengan Django.</p>
-    </footer>
+                {% with current=request.resolver_match.view_name %}
+                <div class="nav-links">
+                    <span class="nav-active-pill" aria-hidden="true"></span>
+                    <a class="nav-link{% if current == 'index' %} is-active{% endif %}" href="{% url 'index' %}"{% if current == 'index' %} aria-current="page"{% endif %}>Beranda</a>
+                    <a class="nav-link{% if current == 'about' %} is-active{% endif %}" href="{% url 'about' %}"{% if current == 'about' %} aria-current="page"{% endif %}>Tentang</a>
+                    <a class="nav-link{% if current == 'projects' %} is-active{% endif %}" href="{% url 'projects' %}"{% if current == 'projects' %} aria-current="page"{% endif %}>Proyek</a>
+                    <a class="nav-link{% if current == 'contact' %} is-active{% endif %}" href="{% url 'contact' %}"{% if current == 'contact' %} aria-current="page"{% endif %}>Kontak</a>
+                </div>
+                {% endwith %}
+
+                <div class="nav-actions">
+                    <button class="theme-toggle" type="button" aria-label="Ganti ke tema gelap">
+                        <span class="theme-toggle__label">Terang</span>
+                        <span class="theme-toggle__track">
+                            <span class="theme-toggle__knob">
+                                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                            </span>
+                        </span>
+                    </button>
+                </div>
+            </nav>
+        </header>
+
+        <main>
+            {% block content %}
+            {% endblock %}
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Portofolio Saya. Dibangun dengan Django.</p>
+        </footer>
+    </div>
+
+    <script src="{% static 'core/theme.js' %}"></script>
+    <script src="{% static 'core/nav.js' %}"></script>
 </body>
 </html>
