@@ -21,7 +21,15 @@
             'project.title': 'Eksplorasi<br>terpilih.',
             'project.intro': 'Proyek-proyek ini tumbuh dari pekerjaan langsung di bidang infrastruktur TI, jaringan, dan otomasi.',
             'contact.title': 'Mari bicara<br>teknologi.',
-            'contact.intro': 'Pilih kanal yang sesuai dengan percakapan, dari pembaruan profesional dan kode hingga hal yang sedang saya dengarkan.'
+            'contact.intro': 'Pilih kanal yang sesuai dengan percakapan, dari pembaruan profesional dan kode hingga hal yang sedang saya dengarkan.',
+            'home.education': 'Pendidikan & Pengalaman Lapangan',
+            'home.leadership': 'Kepemimpinan & Organisasi',
+            'home.projects': 'Proyek & Pencapaian',
+            'home.socials': 'Sosial & Dokumentasi',
+            'home.viewEducation': 'Lihat pendidikan',
+            'home.moreAboutMe': 'Selengkapnya',
+            'home.exploreProjects': 'Jelajahi proyek',
+            'home.connect': 'Terhubung dengan saya'
         },
         en: {
             'nav.home': 'Home',
@@ -44,7 +52,15 @@
             'project.title': 'Selected<br>explorations.',
             'project.intro': 'These projects grow from hands-on work in IT infrastructure, networking, and automation.',
             'contact.title': 'Let\'s talk<br>technology.',
-            'contact.intro': 'Choose the place that fits the conversation, from professional updates and code to what I am listening to.'
+            'contact.intro': 'Choose the place that fits the conversation, from professional updates and code to what I am listening to.',
+            'home.education': 'Education & Field Experience',
+            'home.leadership': 'Leadership & Organizations',
+            'home.projects': 'Projects & Achievements',
+            'home.socials': 'Socials & Documentation',
+            'home.viewEducation': 'View education',
+            'home.moreAboutMe': 'More about me',
+            'home.exploreProjects': 'Explore projects',
+            'home.connect': 'Connect with me'
         }
     };
 
