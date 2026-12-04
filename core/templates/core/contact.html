@@ -1,22 +1,102 @@
 {% extends 'core/base.html' %}
+{% load static %}
 
 {% block title %}Kontak | Portofolio Saya{% endblock %}
 
 {% block content %}
-    <div class="card">
-        <h1>Hubungi Saya</h1>
+<section class="page-content contact-page">
+    <div class="section-wrap">
+        <div class="page-heading">
+            <div><h1>Mari bicara<br><em>teknologi.</em></h1></div>
+            <p class="section-intro">Pilih kanal yang sesuai dengan percakapan, dari pembaruan profesional dan kode hingga catatan dan hal yang sedang saya dengarkan.</p>
+        </div>
 
-        {% if messages %}
-            {% for message in messages %}
-                <p class="notice">{{ message }}</p>
-            {% endfor %}
-        {% endif %}
+        <div class="contact-list">
+            <a class="contact-card glass-panel" href="mailto:hello@example.com">
+                <span class="contact-card-content">
+                    <span class="contact-card-icon">@</span>
+                    <span class="contact-card-copy">
+                        <span class="contact-card-heading"><strong>Email</strong><em>hello@example.com</em></span>
+                        <span class="contact-card-description">Untuk ide proyek, kolaborasi, dan pertanyaan teknis.</span>
+                    </span>
+                </span>
+                <span class="contact-preview"><img src="{% static 'core/images/contact-creator.webp' %}" alt=""></span>
+            </a>
+            <a class="contact-card glass-panel" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+                <span class="contact-card-content">
+                    <span class="contact-card-icon">in</span>
+                    <span class="contact-card-copy">
+                        <span class="contact-card-heading"><strong>LinkedIn</strong><em>Dzulqornain</em></span>
+                        <span class="contact-card-description">Pembaruan profesional dan percakapan seputar infrastruktur, jaringan, dan pengembangan web.</span>
+                    </span>
+                </span>
+                <span class="contact-preview"><img src="{% static 'core/images/server-room.jpg' %}" alt=""></span>
+            </a>
+            <a class="contact-card glass-panel" href="https://github.com/" target="_blank" rel="noreferrer">
+                <span class="contact-card-content">
+                    <span class="contact-card-icon">gh</span>
+                    <span class="contact-card-copy">
+                        <span class="contact-card-heading"><strong>GitHub</strong><em>Dzulqornain</em></span>
+                        <span class="contact-card-description">Kode, skrip, dan eksperimen yang sedang saya kerjakan.</span>
+                    </span>
+                </span>
+                <span class="contact-preview"><img src="{% static 'core/images/network-router.jpg' %}" alt=""></span>
+            </a>
+            <a class="contact-card glass-panel" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+                <span class="contact-card-content">
+                    <span class="contact-card-icon">ig</span>
+                    <span class="contact-card-copy">
+                        <span class="contact-card-heading"><strong>Instagram</strong><em>@dzulqornainsyaiful</em></span>
+                        <span class="contact-card-description">Cuplikan keseharian dan hal-hal di balik layar.</span>
+                    </span>
+                </span>
+                <span class="contact-preview"><img src="{% static 'core/images/dzulqornain-reference.webp' %}" alt=""></span>
+            </a>
+            <a class="contact-card glass-panel" href="https://www.tiktok.com/" target="_blank" rel="noreferrer">
+                <span class="contact-card-content">
+                    <span class="contact-card-icon">tt</span>
+                    <span class="contact-card-copy">
+                        <span class="contact-card-heading"><strong>TikTok</strong><em>@dzulqornainsyaiful</em></span>
+                        <span class="contact-card-description">Video singkat tentang teknologi dan kehidupan sehari-hari.</span>
+                    </span>
+                </span>
+                <span class="contact-preview"><img src="{% static 'core/images/contact-creator.webp' %}" alt=""></span>
+            </a>
+            <a class="contact-card glass-panel" href="https://www.strava.com/" target="_blank" rel="noreferrer">
+                <span class="contact-card-content">
+                    <span class="contact-card-icon">st</span>
+                    <span class="contact-card-copy">
+                        <span class="contact-card-heading"><strong>Strava</strong><em>Dzulqornain</em></span>
+                        <span class="contact-card-description">Aktivitas lari dan bersepeda.</span>
+                    </span>
+                </span>
+                <span class="contact-preview"><img src="{% static 'core/images/contact-running.webp' %}" alt=""></span>
+            </a>
+            <a class="contact-card glass-panel" href="https://open.spotify.com/" target="_blank" rel="noreferrer">
+                <span class="contact-card-content">
+                    <span class="contact-card-icon">sp</span>
+                    <span class="contact-card-copy">
+                        <span class="contact-card-heading"><strong>Spotify</strong><em>Dzulqornain</em></span>
+                        <span class="contact-card-description">Musik yang sedang saya dengarkan.</span>
+                    </span>
+                </span>
+                <span class="contact-preview"><img src="{% static 'core/images/contact-music.webp' %}" alt=""></span>
+            </a>
+        </div>
 
-        <form method="post">
-            {% csrf_token %}
-            {{ form.as_p }}
-            <button type="submit">Kirim</button>
-        </form>
+        <div class="glass-panel contact-form-panel">
+            <h2>Atau kirim pesan langsung</h2>
+            {% if messages %}
+                {% for message in messages %}
+                    <p class="notice">{{ message }}</p>
+                {% endfor %}
+            {% endif %}
+            <form method="post">
+                {% csrf_token %}
+                {{ form.as_p }}
+                <button type="submit" class="button button--primary">Kirim</button>
+            </form>
+        </div>
     </div>
+</section>
 {% endblock %}
-

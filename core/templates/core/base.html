@@ -23,21 +23,28 @@
 
         <header class="site-header">
             <nav class="nav-glass" aria-label="Navigasi utama">
-                <div class="nav-left" aria-hidden="true"></div>
+                <div class="nav-left">
+                    <div class="language-switch" role="group" aria-label="Bahasa">
+                        <span class="language-switch__segments">
+                            <button type="button" class="language-switch__option" data-lang-option="en" aria-pressed="false">EN</button>
+                            <button type="button" class="language-switch__option" data-lang-option="id" aria-pressed="false">ID</button>
+                        </span>
+                    </div>
+                </div>
 
                 {% with current=request.resolver_match.view_name %}
                 <div class="nav-links">
                     <span class="nav-active-pill" aria-hidden="true"></span>
-                    <a class="nav-link{% if current == 'index' %} is-active{% endif %}" href="{% url 'index' %}"{% if current == 'index' %} aria-current="page"{% endif %}>Beranda</a>
-                    <a class="nav-link{% if current == 'about' %} is-active{% endif %}" href="{% url 'about' %}"{% if current == 'about' %} aria-current="page"{% endif %}>Tentang</a>
-                    <a class="nav-link{% if current == 'projects' %} is-active{% endif %}" href="{% url 'projects' %}"{% if current == 'projects' %} aria-current="page"{% endif %}>Proyek</a>
-                    <a class="nav-link{% if current == 'contact' %} is-active{% endif %}" href="{% url 'contact' %}"{% if current == 'contact' %} aria-current="page"{% endif %}>Kontak</a>
+                    <a class="nav-link{% if current == 'index' %} is-active{% endif %}" href="{% url 'index' %}" data-i18n="nav.home"{% if current == 'index' %} aria-current="page"{% endif %}>Beranda</a>
+                    <a class="nav-link{% if current == 'about' %} is-active{% endif %}" href="{% url 'about' %}" data-i18n="nav.about"{% if current == 'about' %} aria-current="page"{% endif %}>Tentang</a>
+                    <a class="nav-link{% if current == 'projects' %} is-active{% endif %}" href="{% url 'projects' %}" data-i18n="nav.project"{% if current == 'projects' %} aria-current="page"{% endif %}>Proyek</a>
+                    <a class="nav-link{% if current == 'contact' %} is-active{% endif %}" href="{% url 'contact' %}" data-i18n="nav.contact"{% if current == 'contact' %} aria-current="page"{% endif %}>Kontak</a>
                 </div>
                 {% endwith %}
 
                 <div class="nav-actions">
-                    <button class="theme-toggle" type="button" aria-label="Ganti ke tema gelap">
-                        <span class="theme-toggle__label">Terang</span>
+                    <button class="theme-toggle" type="button">
+                        <span class="theme-toggle__label" data-i18n="nav.light">Terang</span>
                         <span class="theme-toggle__track">
                             <span class="theme-toggle__knob">
                                 <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
@@ -59,7 +66,9 @@
         </footer>
     </div>
 
+    <script src="{% static 'core/i18n.js' %}"></script>
     <script src="{% static 'core/theme.js' %}"></script>
     <script src="{% static 'core/nav.js' %}"></script>
+    {% block scripts %}{% endblock %}
 </body>
 </html>

@@ -1,12 +1,92 @@
 {% extends 'core/base.html' %}
+{% load static %}
 
 {% block title %}Tentang Saya | Portofolio Saya{% endblock %}
 
 {% block content %}
-    <div class="card">
-        <h1>Tentang Saya</h1>
-        <p>Halo! Saya seorang pengembang web yang sedang mendalami Python dan Django.</p>
-        <p>Website ini saya bangun sebagai bagian dari perjalanan belajar sekaligus personal branding.</p>
+<section class="about-page__section about-page__intro">
+    <div class="section-wrap about-page__intro-inner">
+        <header class="about-page__intro-copy">
+            <h1>Di balik koneksi.</h1>
+            <p>Saya Dzulqornain, seorang Administrator Infrastruktur TI dan Sistem Linux yang juga menyukai pengembangan web. Saya tertarik pada sistem yang membuat segalanya berfungsi, dari kabel jaringan fisik hingga baris kode.</p>
+        </header>
+        <div class="about-page__gallery">
+            <figure class="about-page__photo"><img src="{% static 'core/images/server-room.jpg' %}" alt="Ruang server"><figcaption>Di balik koneksi</figcaption></figure>
+            <figure class="about-page__photo"><img src="{% static 'core/images/network-router.jpg' %}" alt="Router jaringan"><figcaption>Setiap tautan penting</figcaption></figure>
+            <figure class="about-page__photo"><img src="{% static 'core/images/developer-desk.jpg' %}" alt="Meja kerja pengembang"><figcaption>Tempat ide menjadi nyata</figcaption></figure>
+        </div>
     </div>
-{% endblock %}
+</section>
 
+<section class="about-page__section about-page__expertise">
+    <div class="section-wrap">
+        <h2 class="about-page__skills-title">Keahlian Inti</h2>
+        <div class="about-page__carousel glass-panel" data-carousel>
+            <div class="about-page__carousel-body">
+                <div class="about-page__icon-tile" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" width="35" height="35" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="6" rx="1"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-2h14v2"/></svg>
+                </div>
+                <div class="about-page__slide" aria-live="polite">
+                    <h3 data-slide-title>Infrastruktur Jaringan &amp; Perangkat Keras</h3>
+                    <p data-slide-desc>Dibangun di atas pendidikan Teknik Jaringan Komputer, saya bekerja langsung dengan perakitan perangkat keras, instalasi Windows dan Ubuntu, serta konfigurasi perangkat jaringan seperti router MikroTik dan access point.</p>
+                </div>
+            </div>
+            <div class="about-page__carousel-controls">
+                <button type="button" class="about-page__arrow" data-prev aria-label="Keahlian sebelumnya">&larr;</button>
+                <button type="button" class="about-page__arrow" data-next aria-label="Keahlian berikutnya">&rarr;</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="about-page__section about-page__education" id="education-timeline">
+    <div class="section-wrap">
+        <h2 class="about-page__education-title">Linimasa Pendidikan</h2>
+        <ol class="about-page__timeline">
+            <li class="about-page__milestone">
+                <span class="about-page__timeline-node"></span>
+                <article class="about-page__education-card glass-panel">
+                    <h3>SMK IT Smart Informatika Surakarta</h3>
+                    <p class="about-page__org-period">2023 – 2026</p>
+                    <p class="about-page__major">Teknik Jaringan Komputer dan Telekomunikasi</p>
+                    <p class="about-page__education-description">Menyelesaikan program tiga tahun yang berfokus pada perangkat keras komputer, jaringan fisik, routing dan switching, serta pengalaman magang sebagai teknisi lapangan.</p>
+                </article>
+            </li>
+            <li class="about-page__milestone">
+                <span class="about-page__timeline-node"></span>
+                <article class="about-page__education-card glass-panel">
+                    <h3>Pesantren Teknologi Informasi &amp; Komunikasi (PeTIK) Depok</h3>
+                    <div class="about-page__education-period-row"><p class="about-page__org-period">2026 – 2027</p><span class="about-page__current-badge">Saat Ini</span></div>
+                    <p class="about-page__major">Administrasi Jaringan dan Sistem</p>
+                    <p class="about-page__education-description">Saat ini memperdalam administrasi Ubuntu Server, layanan jaringan Linux, Python, dan dasar keamanan sistem.</p>
+                </article>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<section class="about-page__section about-page__organizations" id="organizational-timeline">
+    <div class="section-wrap">
+        <h2 class="about-page__education-title">Linimasa Organisasi</h2>
+        <ol class="about-page__timeline about-page__timeline--organizations">
+            <li class="about-page__milestone">
+                <span class="about-page__timeline-node"></span>
+                <article class="about-page__education-card about-page__organization-card glass-panel">
+                    <h3>Ketua Badan Eksekutif Mahasiswa (BEM) — PeTIK Depok</h3>
+                    <div class="about-page__education-period-row"><p class="about-page__org-period">Agu 2026 – Sekarang</p><span class="about-page__current-badge">Saat Ini</span></div>
+                    <p class="about-page__education-description">Memimpin koordinasi organisasi, inisiatif mahasiswa, dan hubungan eksternal.</p>
+                </article>
+            </li>
+            <li class="about-page__milestone">
+                <span class="about-page__timeline-node"></span>
+                <article class="about-page__education-card about-page__organization-card glass-panel">
+                    <h3>Kepala Divisi — OSIS 15</h3>
+                    <p class="about-page__org-period">Sep 2024 – Okt 2025</p>
+                    <p class="about-page__education-description">Memimpin divisi yang mendukung kegiatan dan minat serta bakat siswa.</p>
+                </article>
+            </li>
+        </ol>
+    </div>
+</section>
+{% endblock %}
+<script src="{% static 'core/about.js' %}"></script>

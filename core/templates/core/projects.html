@@ -1,20 +1,60 @@
 {% extends 'core/base.html' %}
+{% load static %}
 
 {% block title %}Proyek | Portofolio Saya{% endblock %}
 
 {% block content %}
-    <h1>Proyek Saya</h1>
-
-    {% for project in projects %}
-        <div class="card">
-            <h3>{{ project.title }}</h3>
-            <p>{{ project.description }}</p>
-            {% if project.link %}
-                <a href="{{ project.link }}">Lihat proyek</a>
-            {% endif %}
+<section class="page-content project-page">
+    <div class="section-wrap">
+        <div class="page-heading">
+            <div><h1>Eksplorasi<br><em>terpilih.</em></h1></div>
+            <p class="section-intro">Proyek-proyek ini tumbuh dari pekerjaan langsung di bidang infrastruktur TI, jaringan, dan otomasi, sambil membangun aplikasi web yang jelas dan andal.</p>
         </div>
-    {% empty %}
-        <p>Belum ada proyek.</p>
-    {% endfor %}
+
+        <div class="project-grid" id="project-grid">
+            <article class="project-card" data-project="0" tabindex="0">
+                <img src="{% static 'core/images/server-room.jpg' %}" alt="">
+                <div class="project-card-body">
+                    <h2>Infrastruktur, dalam fokus.</h2>
+                    <p>Konsep dasbor pemantauan untuk melihat kesehatan sistem dengan lebih jelas.</p>
+                </div>
+            </article>
+            <article class="project-card" data-project="1" tabindex="0">
+                <img src="{% static 'core/images/network-router.jpg' %}" alt="">
+                <div class="project-card-body">
+                    <h2>Peta jaringan.</h2>
+                    <p>Studi visual tentang bagaimana perangkat dan koneksi saling terhubung.</p>
+                </div>
+            </article>
+            <article class="project-card" data-project="2" tabindex="0">
+                <img src="{% static 'core/images/developer-desk.jpg' %}" alt="">
+                <div class="project-card-body">
+                    <h2>Ruang kerja yang lebih jelas.</h2>
+                    <p>Ruang fokus untuk belajar, membuat, dan terus memperbaiki.</p>
+                </div>
+            </article>
+        </div>
+
+        <div class="project-detail" id="project-detail" hidden>
+            <div class="project-detail-media">
+                <img id="detail-image" src="" alt="">
+                <button type="button" class="about-page__arrow project-prev" data-detail-prev aria-label="Gambar sebelumnya">&larr;</button>
+                <button type="button" class="about-page__arrow project-next" data-detail-next aria-label="Gambar berikutnya">&rarr;</button>
+            </div>
+            <div class="project-detail-body">
+                <h2 id="detail-title"></h2>
+                <p id="detail-summary"></p>
+                <button type="button" class="button button--quiet" data-close>&larr; Kembali ke daftar</button>
+                <h3>Ringkasan proyek</h3>
+                <p id="detail-overview"></p>
+                <h3>Sorotan utama</h3>
+                <ul id="detail-highlights"></ul>
+            </div>
+        </div>
+    </div>
+</section>
 {% endblock %}
 
+{% block scripts %}
+<script src="{% static 'core/project.js' %}"></script>
+{% endblock %}
