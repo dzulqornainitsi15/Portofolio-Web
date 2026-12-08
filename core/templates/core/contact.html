@@ -17,7 +17,7 @@
                     <span class="contact-card-icon">@</span>
                     <span class="contact-card-copy">
                         <span class="contact-card-heading"><strong>Email</strong><em>hello@example.com</em></span>
-                        <span class="contact-card-description">Untuk ide proyek, kolaborasi, dan pertanyaan teknis.</span>
+                        <span class="contact-card-description" data-i18n="contact.c1.desc">Untuk ide proyek, kolaborasi, dan pertanyaan teknis.</span>
                     </span>
                 </span>
                 <span class="contact-preview"><img src="{% static 'core/images/contact-creator.webp' %}" alt=""></span>
@@ -27,7 +27,7 @@
                     <span class="contact-card-icon">in</span>
                     <span class="contact-card-copy">
                         <span class="contact-card-heading"><strong>LinkedIn</strong><em>Dzulqornain</em></span>
-                        <span class="contact-card-description">Pembaruan profesional dan percakapan seputar infrastruktur, jaringan, dan pengembangan web.</span>
+                        <span class="contact-card-description" data-i18n="contact.c2.desc">Pembaruan profesional dan percakapan seputar infrastruktur, jaringan, dan pengembangan web.</span>
                     </span>
                 </span>
                 <span class="contact-preview"><img src="{% static 'core/images/server-room.jpg' %}" alt=""></span>
@@ -37,7 +37,7 @@
                     <span class="contact-card-icon">gh</span>
                     <span class="contact-card-copy">
                         <span class="contact-card-heading"><strong>GitHub</strong><em>Dzulqornain</em></span>
-                        <span class="contact-card-description">Kode, skrip, dan eksperimen yang sedang saya kerjakan.</span>
+                        <span class="contact-card-description" data-i18n="contact.c3.desc">Kode, skrip, dan eksperimen yang sedang saya kerjakan.</span>
                     </span>
                 </span>
                 <span class="contact-preview"><img src="{% static 'core/images/network-router.jpg' %}" alt=""></span>
@@ -47,7 +47,7 @@
                     <span class="contact-card-icon">ig</span>
                     <span class="contact-card-copy">
                         <span class="contact-card-heading"><strong>Instagram</strong><em>@dzulqornainsyaiful</em></span>
-                        <span class="contact-card-description">Cuplikan keseharian dan hal-hal di balik layar.</span>
+                        <span class="contact-card-description" data-i18n="contact.c4.desc">Cuplikan keseharian dan hal-hal di balik layar.</span>
                     </span>
                 </span>
                 <span class="contact-preview"><img src="{% static 'core/images/dzulqornain-reference.webp' %}" alt=""></span>
@@ -57,7 +57,7 @@
                     <span class="contact-card-icon">tt</span>
                     <span class="contact-card-copy">
                         <span class="contact-card-heading"><strong>TikTok</strong><em>@dzulqornainsyaiful</em></span>
-                        <span class="contact-card-description">Video singkat tentang teknologi dan kehidupan sehari-hari.</span>
+                        <span class="contact-card-description" data-i18n="contact.c5.desc">Video singkat tentang teknologi dan kehidupan sehari-hari.</span>
                     </span>
                 </span>
                 <span class="contact-preview"><img src="{% static 'core/images/contact-creator.webp' %}" alt=""></span>
@@ -67,7 +67,7 @@
                     <span class="contact-card-icon">st</span>
                     <span class="contact-card-copy">
                         <span class="contact-card-heading"><strong>Strava</strong><em>Dzulqornain</em></span>
-                        <span class="contact-card-description">Aktivitas lari dan bersepeda.</span>
+                        <span class="contact-card-description" data-i18n="contact.c6.desc">Aktivitas lari dan bersepeda.</span>
                     </span>
                 </span>
                 <span class="contact-preview"><img src="{% static 'core/images/contact-running.webp' %}" alt=""></span>
@@ -77,7 +77,7 @@
                     <span class="contact-card-icon">sp</span>
                     <span class="contact-card-copy">
                         <span class="contact-card-heading"><strong>Spotify</strong><em>Dzulqornain</em></span>
-                        <span class="contact-card-description">Musik yang sedang saya dengarkan.</span>
+                        <span class="contact-card-description" data-i18n="contact.c7.desc">Musik yang sedang saya dengarkan.</span>
                     </span>
                 </span>
                 <span class="contact-preview"><img src="{% static 'core/images/contact-music.webp' %}" alt=""></span>
@@ -85,7 +85,7 @@
         </div>
 
         <div class="glass-panel contact-form-panel">
-            <h2>Atau kirim pesan langsung</h2>
+            <h2 data-i18n="contact.from">Atau kirim pesan langsung</h2>
             {% if messages %}
                 {% for message in messages %}
                     <p class="notice">{{ message }}</p>
