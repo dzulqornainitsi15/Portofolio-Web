@@ -20,6 +20,27 @@
             'about.current': 'Saat Ini',
             'project.title': 'Eksplorasi<br>terpilih.',
             'project.intro': 'Proyek-proyek ini tumbuh dari pekerjaan langsung di bidang infrastruktur TI, jaringan, dan otomasi.',
+            'project.c1.title': 'Infrastruktur, dalam fokus.',
+            'project.c1.desc': 'Konsep dasbor pemantauan untuk melihat kesehatan sistem dengan lebih jelas.',
+            'project.c2.title': 'Peta jaringan.',
+            'project.c2.desc': 'Studi visual tentang bagaimana perangkat dan koneksi saling terhubung.',
+            'project.c3.title': 'Ruang kerja yang lebih jelas.',
+            'project.c3.desc': 'Ruang fokus untuk belajar, membuat, dan terus memperbaiki.',
+            'project.back': '← Kembali ke daftar',
+            'project.overview': 'Ringkasan proyek',
+            'project.highlights': 'Sorotan utama',
+            'project.p1.overview': 'Dasbor ini merangkum ketersediaan layanan, kapasitas host, dan aktivitas jaringan dalam satu tampilan. Insiden ditampilkan lebih dulu, lalu sinyal pendukung di dekatnya.',
+            'project.p1.h1': 'Status layanan dan host sekilas pandang',
+            'project.p1.h2': 'Aktivitas jaringan beserta ketersediaan',
+            'project.p1.h3': 'Ringkasan status yang mudah dipindai',
+            'project.p2.overview': 'Peta ini memperlihatkan bagaimana perangkat, tautan, dan lalu lintas saling berhubungan. Dari gambaran besar topologi, pembaca bisa turun ke satu koneksi yang perlu diperiksa.',
+            'project.p2.h1': 'Hubungan antarperangkat yang mudah dibaca',
+            'project.p2.h2': 'Topologi dari gambaran umum hingga detail',
+            'project.p2.h3': 'Penanda status untuk investigasi cepat',
+            'project.p3.overview': 'Ruang kerja ini tempat ide dicoba, dibangun, dan diperbaiki. Fokusnya kerapian dan kejelasan, supaya setiap perubahan mudah ditelusuri.',
+            'project.p3.h1': 'Lingkungan kerja yang rapi',
+            'project.p3.h2': 'Iterasi kecil dan sering',
+            'project.p3.h3': 'Dokumentasi yang mudah diikuti',
             'contact.title': 'Mari bicara<br>teknologi.',
             'contact.intro': 'Pilih kanal yang sesuai dengan percakapan, dari pembaruan profesional dan kode hingga hal yang sedang saya dengarkan.',
             'home.education': 'Pendidikan & Pengalaman Lapangan',
@@ -29,13 +50,7 @@
             'home.viewEducation': 'Lihat pendidikan',
             'home.moreAboutMe': 'Selengkapnya',
             'home.exploreProjects': 'Jelajahi proyek',
-            'home.connect': 'Terhubung dengan saya',
-            'project.c1.title': 'Infrastruktur, dalam fokus.',
-            'project.c1.desc': 'Konsep dasbor pemantauan untuk melihat kesehatan sistem dengan lebih jelas.',
-            'project.c2.title': 'Peta jaringan.',
-            'project.c2.desc': 'Studi visual tentang bagaimana perangkat dan koneksi saling terhubung.',
-            'project.c3.title': 'Ruang kerja yang lebih jelas.',
-            'project.c3.desc': 'Ruang fokus untuk belajar, membuat, dan terus memperbaiki.'
+            'home.connect': 'Terhubung dengan saya'
         },
         en: {
             'nav.home': 'Home',
@@ -57,6 +72,27 @@
             'about.current': 'Current',
             'project.title': 'Selected<br>explorations.',
             'project.intro': 'These projects grow from hands-on work in IT infrastructure, networking, and automation.',
+            'project.c1.title': 'Infrastructure, in focus.',
+            'project.c1.desc': 'A monitoring dashboard concept for a clearer view of system health.',
+            'project.c2.title': 'The network map.',
+            'project.c2.desc': 'A visual study of how devices and connections fit together.',
+            'project.c3.title': 'A clearer workspace.',
+            'project.c3.desc': 'A focused space for learning, making, and iterating.',
+            'project.back': '← Back to grid',
+            'project.overview': 'Project overview',
+            'project.highlights': 'Key highlights',
+            'project.p1.overview': 'This dashboard brings service availability, host capacity, and network activity into one view. Incidents surface first, with supporting signals close at hand.',
+            'project.p1.h1': 'At-a-glance service and host status',
+            'project.p1.h2': 'Network activity alongside availability',
+            'project.p1.h3': 'Status summaries that are easy to scan',
+            'project.p2.overview': 'The network map shows how devices, links, and traffic relate to one another. It moves from the overall topology down to the specific connection that needs attention.',
+            'project.p2.h1': 'Readable device-to-device relationships',
+            'project.p2.h2': 'Topology from overview to detail',
+            'project.p2.h3': 'Status cues for quick investigation',
+            'project.p3.overview': 'This is where ideas are tried, built, and refined. The focus is on tidiness and clarity, so every change is easy to trace.',
+            'project.p3.h1': 'A tidy working environment',
+            'project.p3.h2': 'Small, frequent iterations',
+            'project.p3.h3': 'Documentation that is easy to follow',
             'contact.title': 'Let\'s talk<br>technology.',
             'contact.intro': 'Choose the place that fits the conversation, from professional updates and code to what I am listening to.',
             'home.education': 'Education & Field Experience',
@@ -66,18 +102,17 @@
             'home.viewEducation': 'View education',
             'home.moreAboutMe': 'More about me',
             'home.exploreProjects': 'Explore projects',
-            'home.connect': 'Connect with me',
-            'project.c1.title': 'Infrastructure, in focus.',
-            'project.c1.desc': 'A monitoring dashboard concept for a clearer view of system health.',
-            'project.c2.title': 'The network map.',
-            'project.c2.desc': 'A visual study of how devices and connections fit together.',
-            'project.c3.title': 'A clearer workspace.',
-            'project.c3.desc': 'A focused space for learning, making, and iterating.'
+            'home.connect': 'Connect with me'
         }
     };
 
     var lang = 'id';
     try { lang = localStorage.getItem('language') === 'en' ? 'en' : 'id'; } catch (e) {}
+
+    function t(key) {
+        var text = dict[lang][key];
+        return text === undefined ? '' : text;
+    }
 
     function apply() {
         document.documentElement.lang = lang;
@@ -90,7 +125,10 @@
             btn.classList.toggle('is-active', active);
             btn.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
+        document.dispatchEvent(new Event('languagechange'));
     }
+
+    window.portfolioI18n = { t: t };
 
     document.querySelectorAll('[data-lang-option]').forEach(function (btn) {
         btn.addEventListener('click', function () {
