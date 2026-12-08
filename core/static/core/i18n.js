@@ -29,7 +29,13 @@
             'home.viewEducation': 'Lihat pendidikan',
             'home.moreAboutMe': 'Selengkapnya',
             'home.exploreProjects': 'Jelajahi proyek',
-            'home.connect': 'Terhubung dengan saya'
+            'home.connect': 'Terhubung dengan saya',
+            'project.c1.title': 'Infrastruktur, dalam fokus.',
+            'project.c1.desc': 'Konsep dasbor pemantauan untuk melihat kesehatan sistem dengan lebih jelas.',
+            'project.c2.title': 'Peta jaringan.',
+            'project.c2.desc': 'Studi visual tentang bagaimana perangkat dan koneksi saling terhubung.',
+            'project.c3.title': 'Ruang kerja yang lebih jelas.',
+            'project.c3.desc': 'Ruang fokus untuk belajar, membuat, dan terus memperbaiki.'
         },
         en: {
             'nav.home': 'Home',
@@ -60,7 +66,13 @@
             'home.viewEducation': 'View education',
             'home.moreAboutMe': 'More about me',
             'home.exploreProjects': 'Explore projects',
-            'home.connect': 'Connect with me'
+            'home.connect': 'Connect with me',
+            'project.c1.title': 'Infrastructure, in focus.',
+            'project.c1.desc': 'A monitoring dashboard concept for a clearer view of system health.',
+            'project.c2.title': 'The network map.',
+            'project.c2.desc': 'A visual study of how devices and connections fit together.',
+            'project.c3.title': 'A clearer workspace.',
+            'project.c3.desc': 'A focused space for learning, making, and iterating.'
         }
     };
 
