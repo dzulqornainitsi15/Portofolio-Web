@@ -62,6 +62,17 @@
             'about.org1.period': 'Agu 2026 – Sekarang',
             'about.org1.desc': 'Memimpin koordinasi organisasi, inisiatif mahasiswa, dan hubungan eksternal.',
             'about.org2.period': 'Sep 2024 – Okt 2025',
+            'about.skill1.title': 'Infrastruktur Jaringan & Perangkat Keras',
+            'about.skill1.desc': 'Dibangun di atas pendidikan Teknik Jaringan Komputer, saya bekerja langsung dengan perakitan perangkat keras, instalasi Windows dan Ubuntu, serta konfigurasi perangkat jaringan seperti router MikroTik dan access point.',
+            'about.skill2.title': 'Administrasi Ubuntu Server',
+            'about.skill2.desc': 'Saya mengelola server Ubuntu untuk layanan jaringan Linux, termasuk pengaturan pengguna, layanan, dan pemantauan dasar.',
+            'about.skill3.title': 'Pengembangan Web dengan Python',
+            'about.skill3.desc': 'Saya membangun situs dengan Django, mulai dari model data, formulir, hingga tampilan halaman yang responsif.',
+            'footer.copy': '© 2026 Portofolio Saya. Dibangun dengan Django.',
+            'title.home': 'Beranda | Portofolio Saya',
+            'title.about': 'Tentang Saya | Portofolio Saya',
+            'title.project': 'Proyek | Portofolio Saya',
+            'title.contact': 'Kontak | Portofolio Saya',
             'about.org2.desc': 'Memimpin divisi yang mendukung kegiatan dan minat serta bakat siswa.',
             'home.edu.body': 'Fondasi teknis saya dimulai dari Teknik Jaringan Komputer dan Telekomunikasi di SMK IT Smart Informatika Surakarta.',
             'home.lead.body': 'Di luar sistem teknis, saya aktif dalam kepemimpinan organisasi mahasiswa, termasuk sebagai Ketua BEM di PeTIK Depok.',
@@ -138,6 +149,17 @@
             'about.org1.period': 'Aug 2026 – Present',
             'about.org1.desc': 'Leading organizational coordination, student initiatives, and external relations.',
             'about.org2.period': 'Sep 2024 – Oct 2025',
+            'about.skill1.title': 'IT Infrastructure & Hardware',
+            'about.skill1.desc': 'Built on a three-year foundation in Computer Network and Telecommunication Engineering, I work hands-on with computer hardware assembly, Windows and Ubuntu OS installations, and network device configuration, including MikroTik routers and access points.',
+            'about.skill2.title': 'Ubuntu Server Administration',
+            'about.skill2.desc': 'I manage Ubuntu servers for Linux network services, including user management, services, and basic monitoring.',
+            'about.skill3.title': 'Web Development with Python',
+            'about.skill3.desc': 'I build sites with Django, from data models and forms to responsive page layouts.',
+            'footer.copy': '© 2026 Portfolio. Built with Django.',
+            'title.home': 'Home | Portfolio',
+            'title.about': 'About Me | Portfolio',
+            'title.project': 'Projects | Portfolio',
+            'title.contact': 'Contact | Portfolio',
             'about.org2.desc': 'Leading the division that supports student activities and talents.',
             'home.edu.body': 'My technical foundation began in Computer Network and Telecommunication Engineering at SMK IT Smart Informatika Surakarta.',
             'home.lead.body': 'Beyond technical systems, I am active in student leadership, including as President of the Student Executive Board (BEM) at PeTIK Depok.',
@@ -163,6 +185,11 @@
     }
 
     function apply() {
+        var titleEl = document.querySelector('title');
+        var titleKey = document.body.getAttribute('data-title-key');
+        if (titleEl && titleKey && dict[lang][titleKey]) { titleEl.textContent = dict[lang][titleKey]; }
+        var footerEl = document.querySelector('[data-i18n-footer]');
+        if (footerEl) { footerEl.textContent = dict[lang]['footer.copy']; }
         document.documentElement.lang = lang;
         document.querySelectorAll('[data-i18n]').forEach(function (el) {
             var text = dict[lang][el.getAttribute('data-i18n')];
